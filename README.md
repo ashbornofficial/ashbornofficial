@@ -18,7 +18,7 @@ fn who_am_i() -> String {
         "nickname": "ashbornofficial",
         "mobileNo": Soon,
         "instagram": "Soon", // Insta SUCKS , uninstalled
-        "discord": "ashbornofficial", // dead
+        "discord": "ashborn_official", // dead
         "age": (1 << 4) + (1 << 3) - (1 << 0),
         "country": "India", // PROUD INDIAN
         "os": "Nix OS",  // I used Arch BTW 😏 , now exploring Nix
