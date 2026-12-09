@@ -1,86 +1,34 @@
-<div align="center">
+<img align="right" alt="GIF" height="250px" src="https://media.tenor.com/N5fU8iyU9F4AAAAi/shigure-ui-dance.gif" />
+<h3> Hi 👋🏼 I'm Ashborn !</h3>
 
-<img src="assets/banner.webp" width="100%" alt="Ashborn" />
+## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/falcon_clutch71) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/falcon71181) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhay-thakur-81a3952bb) 
 
-</div>
+Open source is awesome right? <img src="https://github.com/hahwul/hahwul/assets/13212227/af41f7bf-5b41-42dd-aed3-8560a6e3187d" width="50">
 
-<br/>
-
-# Hi everyone :wave:
-
-I'm a learner and love to create stuffs, lets hacking things together @ [OpenAI](https://openai.com).
+<h2>$whoami</h2>
 
 
-<details>
-<summary>
-  More stuff about me
-</summary>
+```rust
+use serde_json::json;
 
-## Quick overview
+fn who_am_i() -> String {
+    let me = json!({
+        "name": "Ashborn",
+        "nickname": "ashbornofficial",
+        "mobileNo": Soon,
+        "instagram": "Soon", // Insta SUCKS , uninstalled
+        "discord": "ashbornofficial", // dead
+        "age": (1 << 4) + (1 << 3) - (1 << 0),
+        "country": "India", // PROUD INDIAN
+        "os": "Nix OS",  // I used Arch BTW 😏 , now exploring Nix
+        "status": "single & broke", // + Lazy + Dumb
+    });
 
+    me.to_string()
+}
 
-#### GitHub stats 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=filiptronicek&show_icons=true&line_height=27&include_all_commits=true" alt="My github stats" />
-</a>  
-
-
-### What I do
-
-I do Open Source. In fact, I do Open Source so much, that 95% of my work on
-GitHub is free and open to everyone. I am really passionate about doing web
-development, learn hacking - do hacking, create stuffs, it is in my opinion the best combination of logical programming and
-(sometimes) beautiful design.
-
-💜 INTERESTS
-Gaming / Anime / Tech / Design / Problem Solving
-
-## My skills 📜
-
-### Web technologies
-
-- JavaScript
-- TypeScript
-- Next.js
-- Prisma
-- HTML, CSS 
-- SCSS
-- Node.js 
-- Deno
-- WordPress
-- PHP
-- MySQL
-- Microsoft Azure 
-
-### Application Development
-
-- Python 
-- C++ (sort of)
-
-### Productivity utilities
-
-- Microsoft Office 
-  [Excel]
-  and
-  [Word]
-### Languages 🌐
-
-| Language      | Proficiency                                                               |
-| ------------- | ------------------------------------------------------------------------- |
-| English       | A1                                                                        |
-| Korean        | B1                                                                        |
-| Spanish       | C2                                                                        |
-
-## What I'm currently learning 📚
-
-- Diving into VS Code's code base
-- Typescript's magic
-- Rust's blazing-fastness
-
-## My own dictionary 📕:
-
-| Word / abreviation | Meaning                                                | Note                                             |
-| ------------------ | ------------------------------------------------------ | ------------------------------------------------ |
-| FFWS               | Free Fire World Series                                 | I want to win that.                              |
-
-</details>
+fn main() {
+    println!("{}", who_am_i());
+}
+```
